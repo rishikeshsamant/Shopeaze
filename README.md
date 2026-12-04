@@ -52,7 +52,7 @@ Kitna, kab, kaise — sab manage karo Shopeaze pe, ab sab kuch aasaan hai!"**
 
 The inspiration for our idea came from a conversation with a small businessman who runs a mess meal delivery service. He once shared a challenge he was facing, and that stuck with us. We took it as a personal mission to solve that problem — and that's how **Shopeaze** was born.
 
-🚨 Archived: This was our first full-fledged hackathon project. We’ve kept it raw, with all its original bugs and code, as a snapshot of where we started.
+🚨 Archived: This was our first full-fledged hackathon project. 
 Let us introduce you to the team behind **Shopeaze** and the roles each of us played in bringing this idea to life.
 
 - [**Rishikesh Samant**](https://www.linkedin.com/in/rishikeshsamant/) — *Team Lead & Backend Developer*
